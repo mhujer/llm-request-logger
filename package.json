@@ -1,0 +1,14 @@
+{
+  "name": "llm-request-logger",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "description": "Zero-dependency proxy that logs Claude Code / Codex LLM requests as Markdown",
+  "scripts": {
+    "start": "node proxy.ts",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}
